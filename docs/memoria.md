@@ -2,8 +2,7 @@
 
 **Proyecto intermodular · 2.º DAM**  
 **IES Juan Bosco · Curso 2026-2027**  
-**Autor/a:** [Nombre y apellidos]  
-**Fecha:** [Fecha de entrega]
+**Autor/a:** Fátima Zahra Yaagoub  
 
 ## 1. Introducción
 
