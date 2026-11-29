@@ -1,7 +1,5 @@
 # CitaFácil
 
-![Logotipo](img/logo.png)
-
 **Proyecto intermodular · 2.º Desarrollo de Aplicaciones Multiplataforma**  
 **IES Juan Bosco · Curso 2026-2027**
 
