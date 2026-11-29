@@ -34,12 +34,9 @@ Estas tecnologías son una propuesta inicial pendiente de aprobación.
 
 ## Puesta en marcha
 
-En esta fase no hay una aplicación ejecutable. El archivo SQL es un borrador inicial del modelo de datos y se revisará durante el análisis y diseño.
-
+En esta fase no hay una aplicación ejecutable.
 ## Seguridad
 
-No se deben subir contraseñas, tokens ni credenciales reales al repositorio. Los datos utilizados para pruebas serán ficticios.
 
 ## Uso de IA
 
-Se ha utilizado ChatGPT como apoyo para preparar el anteproyecto. El uso se declara y describe en el apartado 8 de la memoria.
