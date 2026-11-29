@@ -1,0 +1,16 @@
+.idea/
+*.iml
+.gradle/
+local.properties
+.cxx/
+**/build/
+target/
+*.class
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+secrets/
+.DS_Store
+Thumbs.db
