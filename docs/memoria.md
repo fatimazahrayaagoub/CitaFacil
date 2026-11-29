@@ -66,18 +66,6 @@ He elegido esta temática porque es una necesidad que aparece en muchos tipos de
 
 Este apartado se completará en el siguiente hito, cuando se concreten los requisitos funcionales y no funcionales de la aplicación.
 
-**Requisitos funcionales**
-
-| Código | Descripción | Prioridad |
-|---|---|---|
-| RF01 | Pendiente de concretar | Alta |
-
-**Requisitos no funcionales**
-
-| Código | Descripción |
-|---|---|
-| RNF01 | Pendiente de concretar |
-
 ### 2.2. Identificación del público
 
 Pendiente de desarrollar.
@@ -86,9 +74,6 @@ Pendiente de desarrollar.
 
 Pendiente de desarrollar.
 
-| Aplicación | Puntos fuertes | Puntos débiles | Diferencia con mi proyecto |
-|---|---|---|---|
-| Pendiente | | | |
 
 ### 2.4. Protección de datos
 
@@ -150,9 +135,6 @@ El diseño es un primer boceto y podrá modificarse cuando se definan todos los 
 
 Pendiente de desarrollar. Se definirán los endpoints cuando se concrete el análisis de requerimientos.
 
-| Método | Endpoint | Descripción | Requiere rol |
-|---|---|---|---|
-| | Pendiente | Pendiente | |
 
 ### 3.4. Diseño de la interfaz de usuario
 
@@ -168,19 +150,15 @@ Pendiente de concretar en los siguientes hitos.
 
 ### 4.1. Desarrollo de las funcionalidades
 
-Pendiente. En el Hito 1 todavía no se ha comenzado la implementación funcional.
+Pendiente.
 
 ### 4.2. Seguridad
 
-Pendiente de implementar y documentar durante el desarrollo. Se tendrá en cuenta el almacenamiento de contraseñas mediante hash, la protección de credenciales y el control de acceso según los roles.
+Pendiente .
 
 ### 4.3. Pruebas unitarias y de integración
 
-Pendiente. Las pruebas se definirán y documentarán cuando se implemente la API y la aplicación cliente.
-
-| Código | Qué se prueba | Resultado esperado | Resultado obtenido |
-|---|---|---|---|
-| | Pendiente | | |
+Pendiente.
 
 ### 4.4. Corrección de errores y optimización
 
@@ -218,7 +196,7 @@ Pendiente.
 
 ## 7. Conclusiones
 
-Pendiente de completar al finalizar el proyecto.
+Pendiente .
 
 ### 7.1. Evaluación del proyecto
 
@@ -226,11 +204,7 @@ Pendiente.
 
 ### 7.2. Cumplimiento de objetivos y requisitos
 
-Pendiente de completar al finalizar el desarrollo.
-
-| Objetivo / requisito | ¿Cumplido? | Observaciones |
-|---|---|---|
-| | | |
+Pendiente .
 
 ### 7.3. Lecciones aprendidas y recomendaciones
 
@@ -240,14 +214,8 @@ Pendiente.
 
 ## 8. Declaración de uso de IA generativa
 
-Para la preparación de este anteproyecto se ha utilizado ChatGPT como apoyo para organizar la estructura inicial de la memoria, redactar una primera propuesta de descripción y objetivos, plantear tecnologías y elaborar un primer boceto del modelo de datos. El contenido debe ser revisado y comprendido por la autora, que adaptará las decisiones y comprobará los resultados durante el desarrollo.
-
-| Herramienta | Uso | Parte del proyecto | Revisión / adaptación realizada |
-|---|---|---|---|
-| ChatGPT (OpenAI) | Apoyo en la organización y redacción inicial del anteproyecto y propuesta de modelo de datos. | README, introducción, tecnologías previstas y primer boceto de tablas. | La autora debe revisar el contenido, adaptarlo a las indicaciones de la profesora y ser capaz de explicar las decisiones tomadas. |
 
 ---
 
 ## 9. Bibliografía y referencias
 
-Pendiente de completar conforme se consulten recursos técnicos durante el desarrollo.
