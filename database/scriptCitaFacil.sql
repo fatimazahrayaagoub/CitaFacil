@@ -1,5 +1,4 @@
 -- CitaFácil - borrador inicial de base de datos
--- MySQL 8+. Esquema preliminar para el anteproyecto; sin datos personales reales.
 CREATE DATABASE IF NOT EXISTS citafacil CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE citafacil;
 
@@ -66,5 +65,4 @@ CREATE TABLE citas (
   INDEX idx_cita_horario_estado (horario_id, estado)
 ) ENGINE=InnoDB;
 
--- Pendiente antes de una versión funcional: modelar intervalos concretos de reserva,
--- validar solapamientos, concurrencia y horarios recurrentes/excepciones.
+
