@@ -105,7 +105,6 @@ flowchart LR
 | Módulo empresarial | Odoo | Desarrollo de un módulo propio relacionado con las citas. |
 | Documentación de API | Swagger / OpenAPI | Documentación de los endpoints. |
 
-Estas tecnologías son una propuesta inicial para el anteproyecto y quedan pendientes del visto bueno de la profesora.
 
 ### 3.2. Modelo de datos
 
